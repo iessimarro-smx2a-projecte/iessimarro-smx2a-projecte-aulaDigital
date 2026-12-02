@@ -45,7 +45,7 @@ Disseny i implementació d'una aula digital amb xarxa local cablejada, pissarra 
 </tbody>
 </table>
 
-*Exemple didàctic elaborat pel professorat a partir de la «Guia de la memòria del projecte». El repositori GitHub, les fites, les etiquetes i les Issues #1 a #13 són els reals del projecte; els noms, els preus, les dates, les captures i les Issues #14 a #21 són simulats.*
+*Exemple didàctic elaborat pel professorat a partir de la «Guia de la memòria del projecte». El repositori GitHub, les fites, les etiquetes i les Issues són els reals del projecte; els noms, els preus, les dates i les captures són simulats.*
 
 **Resum**
 
