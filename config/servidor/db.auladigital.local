@@ -1,0 +1,11 @@
+; /etc/bind/db.auladigital.local · Zona directa (Issue #9)
+$TTL 86400
+@   IN  SOA srv-aula.auladigital.local. admin.auladigital.local. (
+            2027050402 ; serial
+            3600 900 604800 86400 )
+@        IN  NS  srv-aula.auladigital.local.
+srv-aula IN  A   192.168.1.254
+gw       IN  A   192.168.1.1
+imp      IN  A   192.168.1.5
+pd       IN  A   192.168.1.6
+prof     IN  A   192.168.1.7
